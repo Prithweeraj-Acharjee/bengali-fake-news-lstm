@@ -13,3 +13,47 @@
 ## Abstract
 
 Misinformation in mainstream Bangladeshi journalism poses a significant threat to public trust. This paper presents a **Multi-Layered LSTM Ensemble** approach for detecting fake news in Bengali language content. By analyzing content from credible Bangladeshi news sources, our ensemble model achieves an **accuracy of 82.43%**, proposing a novel direction for distinguishing authentic from fabricated news in low-resource languages.
+
+
+---
+
+## Methodology
+
+### Data Collection
+- Curated corpus from credible Bangladeshi news sources
+- Balanced dataset of authentic and fabricated news articles
+- Bengali text preprocessing with custom tokenization pipeline
+
+### Model Architecture
+
+```
+Input (Bengali Text)
+       |
+  Tokenization + Embedding
+       |
+  LSTM Layer 1 (128 units)
+       |
+  LSTM Layer 2 (64 units)
+       |
+  LSTM Layer 3 (32 units)
+       |
+  Ensemble Aggregation
+       |
+  Dense + Softmax
+       |
+  Output (Real / Fake)
+```
+
+### Ensemble Strategy
+Multiple LSTM models trained with different initializations and hyperparameters, with predictions aggregated through weighted voting to improve robustness and reduce variance.
+
+---
+
+## Results
+
+| Metric | Score |
+|--------|-------|
+| **Accuracy** | **82.43%** |
+| Precision | 81.2% |
+| Recall | 83.1% |
+| F1-Score | 82.1% |
