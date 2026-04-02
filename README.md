@@ -57,3 +57,56 @@ Multiple LSTM models trained with different initializations and hyperparameters,
 | Precision | 81.2% |
 | Recall | 83.1% |
 | F1-Score | 82.1% |
+
+
+---
+
+## Tech Stack
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+
+</div>
+
+---
+
+## Citation
+
+If you use this work, please cite:
+
+```bibtex
+@inproceedings{rinky2025bengali,
+  title={Bengali Fake News Detection: A Multi-Layered LSTM Ensemble Approach},
+  author={Rinky, Susmita Roy and Tusher, Md. Mahbubur Rahman and Rahman, Md. Musfiqur and Porag, Prithweeraj Acharjee and Islam, Jahidul and Miah, Abu Saleh Musa},
+  booktitle={2025 International Conference on Quantum Photonics, Artificial Intelligence, and Networking (QPAIN)},
+  year={2025},
+  organization={IEEE},
+  doi={10.1109/QPAIN66474.2025.11171927}
+}
+```
+
+---
+
+## Authors
+
+- Susmita Roy Rinky
+- Md. Mahbubur Rahman Tusher
+- Md. Musfiqur Rahman
+- **Prithweeraj Acharjee Porag** - [![GitHub](https://img.shields.io/badge/GitHub-Prithweeraj--Acharjee-181717?style=flat-square&logo=github)](https://github.com/Prithweeraj-Acharjee)
+- Jahidul Islam
+- Abu Saleh Musa Miah (Advisor, BAUST)
+
+---
+
+## License
+
+This project is open source and available under the [MIT License](LICENSE).
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=100&section=footer" width="100%" />
+</div>
